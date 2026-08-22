@@ -37,7 +37,7 @@ npm install -g vercel
 cd portfolio-site
 vercel        # follow the prompts, accept defaults
 vercel env add RESEND_API_KEY        # paste your re_... key when asked
-vercel env add CONTACT_TO_EMAIL      # e.g. rashidsaif239@gmail.com
+vercel env add CONTACT_TO_EMAIL      # e.g. syedraxhidsaif@gmail.com
 vercel --prod
 ```
 
@@ -48,7 +48,7 @@ vercel --prod
 3. Framework preset: **Other** (no build step needed).
 4. Before deploying, open **Environment Variables** and add:
    - `RESEND_API_KEY` = your Resend key
-   - `CONTACT_TO_EMAIL` = `rashidsaif239@gmail.com`
+   - `CONTACT_TO_EMAIL` = `syedraxhidsaif@gmail.com`
 5. Click **Deploy**.
 
 Either way, once deployed you'll get a live URL like
