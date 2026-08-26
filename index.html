@@ -1626,15 +1626,17 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div class="eyebrow">Featured Projects</div>
-          <h2>Work that shows the analysis, not just the answer</h2>
-          <p>Each project below includes the full case study — objective, data, methodology and takeaways.</p>
+          <h2>Models built to be defended,<br>not just submitted.</h2>
+          <p>Self-directed work covering valuation, portfolio analytics, forecasting, and dashboarding — the same
+            workflow used on the job.</p>
         </div>
         <div class="filter-row reveal" id="filterRow">
           <button class="filter-chip active" data-filter="all">All</button>
-          <button class="filter-chip" data-filter="modeling">Financial Modeling</button>
           <button class="filter-chip" data-filter="valuation">Valuation</button>
           <button class="filter-chip" data-filter="python">Python</button>
+          <button class="filter-chip" data-filter="forecasting">Forecasting</button>
           <button class="filter-chip" data-filter="powerbi">Power BI</button>
+          <button class="filter-chip" data-filter="ai">AI in Finance</button>
         </div>
         <div class="projects-grid reveal" id="projectsGrid"></div>
       </div>
@@ -1676,9 +1678,9 @@
           <h3>Get the full picture in one document.</h3>
           <p>Every project, internship and certification above, in a single recruiter-friendly resume.</p>
           <div class="resume-ctas">
-            <a href="https://docs.google.com/document/d/16TOjm6ow_Wz3RwIyJSTybUMtPyIzBWZRwwExIbrlN0E/edit?usp=sharing"
+            <a href="https://docs.google.com/document/d/10kgWkdg_AJfqoZUtvWHM3Y0remI3rxx2gyZYeW56N6k/edit?usp=sharing"
               target="_blank" rel="noopener" class="btn btn-primary">Download Resume</a>
-            <a href="https://docs.google.com/document/d/16TOjm6ow_Wz3RwIyJSTybUMtPyIzBWZRwwExIbrlN0E/edit?usp=sharing"
+            <a href="https://docs.google.com/document/d/10kgWkdg_AJfqoZUtvWHM3Y0remI3rxx2gyZYeW56N6k/edit?usp=sharing"
               target="_blank" rel="noopener" class="btn btn-ghost">View Resume</a>
           </div>
         </div>
@@ -1867,77 +1869,44 @@
     /* ---------- PROJECT DATA ---------- */
     const projects = [
       {
-        id: 'portfolio-opt',
-        cats: ['python', 'risk'],
-        tag: 'Python · Quantitative',
-        title: 'Stock Portfolio Optimization',
-        desc: 'End-to-end portfolio optimization pipeline on historical market data, from collection through risk-adjusted return analysis.',
-        tools: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'yfinance'],
-        github: 'https://github.com/syedraxhidsaif-code/Stock-Portfolio-Optimization',
-        overview: 'A quantitative pipeline that pulls historical market data and turns it into a risk-aware view of a stock portfolio.',
-        objective: 'Build a repeatable workflow to evaluate a set of holdings on return and risk, and surface diversification opportunities.',
-        data: 'Historical price data for the selected holdings, pulled via the yfinance API.',
-        methodology: [
-          'Collected, cleaned and explored historical price data via yfinance.',
-          'Computed daily, monthly and annual returns, CAGR, and log/cumulative return series.',
-          'Quantified risk using volatility, drawdown, Value at Risk (VaR) and Conditional VaR (CVaR).',
-          'Ran correlation analysis across holdings to identify diversification opportunities.'
-        ],
-        takeaways: 'Return alone is an incomplete picture — pairing it with volatility, drawdown and correlation gives a much clearer read on portfolio construction and diversification.'
+        num: '01',
+        cats: ['valuation', 'powerbi'],
+        tag: 'FMCG Valuation',
+        title: 'Financial Analysis & Valuation of Hindustan Unilever (HUL)',
+        desc: "Built a 5-year financial model with P&L analysis, key ratios, and DCF valuation to estimate HUL's intrinsic value and assess its investment potential.",
+        tools: ['Financial Statement Analysis', 'DCF Valuation', 'Excel Dashboard', 'Power BI']
       },
       {
-        id: 'hul-valuation',
-        cats: ['modeling', 'valuation'],
-        tag: 'Excel · Valuation',
-        title: 'Financial Modeling & Valuation — Hindustan Unilever Ltd.',
-        desc: 'Integrated three-statement model and DCF valuation built from HUL\'s historical filings, ending in an investment recommendation.',
-        tools: ['Microsoft Excel', 'DCF', 'WACC', 'CAPM'],
-        github: '',
-        overview: 'A full financial model and valuation exercise built on a real, publicly listed company — Hindustan Unilever Ltd.',
-        objective: 'Forecast HUL\'s financial performance and estimate its fair value to support an investment view.',
-        data: 'HUL\'s historical financial statements from public filings.',
-        methodology: [
-          'Built an integrated three-statement model — Income Statement, Balance Sheet, Cash Flow — forecasting performance from historicals.',
-          'Performed DCF valuation using WACC and CAPM to discount projected free cash flows.',
-          'Conducted ratio analysis to sense-check operating and financial performance.',
-          'Produced a data-backed investment recommendation.'
-        ],
-        takeaways: 'Connecting the three statements first, then layering valuation on top, keeps assumptions honest and the final recommendation traceable back to the numbers.'
+        num: '02',
+        cats: ['python'],
+        tag: 'Python',
+        title: 'Stock Portfolio Optimization Using Python',
+        desc: 'Analyzed historical stock data to optimize a portfolio using Sharpe ratio and efficient frontier techniques, with visualized risk-return tradeoffs.',
+        tools: ['Pandas', 'NumPy', 'Matplotlib', 'yFinance', 'Jupyter']
       },
       {
-        id: 'bi-dashboard',
+        num: '03',
+        cats: ['forecasting'],
+        tag: 'Forecasting',
+        title: 'Financial Forecasting Model',
+        desc: 'Three-statement forecast linking revenue drivers to the income statement, balance sheet, and cash flow, with scenario analysis for upside/downside cases.',
+        tools: ['Revenue Forecasting', 'Scenario Analysis', '3-Statement Model']
+      },
+      {
+        num: '04',
         cats: ['powerbi'],
-        tag: 'Power BI · Reporting',
-        title: 'Interactive Financial Dashboard',
-        desc: 'A Power BI dashboard tracking revenue, expenses, profitability and KPIs for management reporting, with automated data prep.',
-        tools: ['Power BI', 'DAX', 'Power Query', 'Excel'],
-        github: '',
-        overview: 'A management-reporting dashboard designed to give decision-makers a live view of financial performance.',
-        objective: 'Replace static reporting with an interactive view of revenue, expenses, profitability and key KPIs.',
-        data: 'Structured financial and operational data prepared for reporting.',
-        methodology: [
-          'Automated data transformation using Power Query.',
-          'Built custom business metrics with DAX.',
-          'Designed drill-through and slicer-based views for management reporting.'
-        ],
-        takeaways: 'A well-modeled DAX layer does most of the heavy lifting — the dashboard itself becomes a thin, fast layer on top of clean, automated data prep.'
+        tag: 'Power BI',
+        title: 'Power BI Financial Dashboard',
+        desc: 'Interactive dashboard tracking KPIs across revenue, profit, and expenses, built to surface business insights at a glance for non-technical stakeholders.',
+        tools: ['DAX', 'KPIs', 'Interactive Dashboard']
       },
       {
-        id: 'forecast-budget',
-        cats: ['modeling'],
-        tag: 'Excel · Planning',
-        title: 'Financial Forecasting & Budgeting Model',
-        desc: 'A scenario-based forecasting and budgeting model covering revenue, expenses, profitability and cash flow planning.',
-        tools: ['Microsoft Excel', 'Scenario Analysis'],
-        github: '',
-        overview: 'A planning model built to support forward-looking budgeting decisions rather than just historical reporting.',
-        objective: 'Give a structured, scenario-based view of revenue, expenses, profitability and cash flow for planning purposes.',
-        data: 'Historical revenue, expense and cash flow figures used as the base for projections.',
-        methodology: [
-          'Developed a forecasting and budgeting model covering revenue, expenses, profitability and cash flow planning.',
-          'Applied trend analysis to build best-case, base-case and worst-case scenarios.'
-        ],
-        takeaways: 'Scenario ranges — not single-point forecasts — are what make a budgeting model actually useful for planning under uncertainty.'
+        num: '05',
+        cats: ['ai'],
+        tag: 'AI in Finance',
+        title: 'AI in Financial Analytics',
+        desc: "Applied AI tools across the financial analysis workflow — from faster ratio computation to AI-assisted reporting — as part of L&T EduTech's certification program. Learning outcome: AI accelerates the mechanical parts of analysis, but judgment on what the numbers mean still has to be human.",
+        tools: ['AI Tools', 'Financial Analytics', 'Reporting Automation']
       }
     ];
 
@@ -1948,17 +1917,15 @@
         const card = document.createElement('div');
         card.className = 'project-card';
         card.innerHTML = `
-      <div class="pc-tag">${p.tag}</div>
+      <div class="pc-tag">${p.num} / ${p.tag}</div>
       <div class="pc-title">${p.title}</div>
       <div class="pc-desc">${p.desc}</div>
       <div class="pc-tools">${p.tools.map(t => `<span class="pc-tool">${t}</span>`).join('')}</div>
       <div class="pc-links">
-        <button class="btn-text" data-open="${p.id}">Project Details <span class="arrow">→</span></button>
-        ${p.github ? `<a class="btn-text" href="${p.github}" target="_blank" rel="noopener">GitHub</a>` : ''}
+        <a class="btn-text" href="#contact">Request project link <span class="arrow">→</span></a>
       </div>`;
         grid.appendChild(card);
       });
-      grid.querySelectorAll('[data-open]').forEach(btn => btn.addEventListener('click', () => openModal(btn.dataset.open)));
     }
     renderProjects('all');
 
